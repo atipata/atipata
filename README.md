@@ -32,5 +32,5 @@ I work on Thai speech and language technology, applied NLP/ML, and human-centere
 
 ## Contact
 
-<a href="https://www.linkedin.com/in/atipat-beau-a8a592338/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/atipat-buranavatanachoke/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:atipatburanavatanachoke@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
