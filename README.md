@@ -5,7 +5,7 @@ I work on Thai speech and language technology, applied NLP/ML, and human-centere
 
 - 🗣️ Currently building Thai and Isan-dialect voice interaction for an **Elderly Companion Robot** (capstone)
 - 📄 Built a Thai/English **OCR and document classification system** at Bangkok Bank (97.5% accuracy)
-- 🎮 Developed gamified app features in **Unity (C#)** at Bot and Life
+- 🎮 Developed gamified app features in ** (C#)** at Bot and Life
 - 🔬 Interests: speech and dialogue technology, voice privacy, AI-supported learning, Thai NLP
 
 ## Tech
